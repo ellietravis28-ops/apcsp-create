@@ -18,6 +18,10 @@
 # # #(Song name, how many notes it is above b)
 
 # song_num = int(input("Number of songs: "))
+
+
+
+
 song_num = 0
 done_entering = False
 while done_entering != True:
@@ -34,6 +38,17 @@ print(str(song_num) + " songs in list")
 
 for songs in range (song_num):
  hello = 1
+
+items = []
+
+while True:
+   value = input("Enter an item(or 'done to finish:) ")
+
+   if value.lower() == "done":
+      break
+   items.append(value)
+print(items)
+
 
 
 # songs = ["hi"]
