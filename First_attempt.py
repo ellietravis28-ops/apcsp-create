@@ -22,31 +22,33 @@
 
 
 
-song_num = 0
-done_entering = False
-while done_entering != True:
-    song_num += 1
-    song_name = input("Enter song name " + str(song_num) + " ")
-    highest_note = input("Enter the highest note in the song ")
-    note_num = input("Enter the highest note number in the song ")
-    print("are you done?")
-    response_to_done = input("type d if done ")
-    if (response_to_done == "d"):
-        done_entering = True
+# song_num = 0
+# done_entering = False
+# while done_entering != True:
+#     song_num += 1
+#     song_name = input("Enter song name " + str(song_num) + " ")
+#     highest_note = input("Enter the highest note in the song ")
+#     note_num = input("Enter the highest note number in the song ")
+#     print("are you done?")
+#     response_to_done = input("type d if done ")
+#     if (response_to_done == "d"):
+#         done_entering = True
 
-print(str(song_num) + " songs in list")
+# print(str(song_num) + " songs in list")
 
-for songs in range (song_num):
- hello = 1
+# for songs in range (song_num):
+#  hello = 1
 
 items = []
 
 while True:
-   value = input("Enter an item(or 'done to finish:) ")
+   value = input("Enter an item (press Enter to finish): ")
 
-   if value.lower() == "done":
+   if value.lower() == "":
       break
+   
    items.append(value)
+   
 print(items)
 
 
