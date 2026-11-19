@@ -19,37 +19,47 @@
 
 # song_num = int(input("Number of songs: "))
 
+def range_for_different_people (highest_pitch):
+   pass
 
+items =[]
+song_num = -1
+done_entering = False
+while done_entering != True:
+    song_num += 1
+    song_name = input("Enter song name (press Enter to finish) " + str(song_num) + ": ")
+    # highest_note = input("Enter the highest note in the song ")
+    # note_num = input("Enter the highest note number in the song ")
+    if song_name.lower() == "":
+       break
 
+    items.append(song_name)
 
-# song_num = 0
-# done_entering = False
-# while done_entering != True:
-#     song_num += 1
-#     song_name = input("Enter song name " + str(song_num) + " ")
-#     highest_note = input("Enter the highest note in the song ")
-#     note_num = input("Enter the highest note number in the song ")
-#     print("are you done?")
-#     response_to_done = input("type d if done ")
-#     if (response_to_done == "d"):
-#         done_entering = True
-
-# print(str(song_num) + " songs in list")
-
-# for songs in range (song_num):
-#  hello = 1
-
-items = []
-
-while True:
-   value = input("Enter an item (press Enter to finish): ")
-
-   if value.lower() == "":
-      break
-   
-   items.append(value)
-   
 print(items)
+
+    # print("are you done?")
+    # response_to_done = input("type d if done ")
+    # if (response_to_done == "d"):
+    #     done_entering = True
+
+print(str(song_num) + " songs in list")
+
+for songs in range (song_num):
+ hello = 1
+
+
+
+# items = []
+
+# while True:
+#    value = input("Enter an item (press Enter to finish): ")
+
+#    if value.lower() == "":
+#       break
+   
+#    items.append(value)
+
+# print(items)
 
 
 
