@@ -19,33 +19,70 @@
 
 # song_num = int(input("Number of songs: "))
 
-def range_for_different_people (highest_pitch):
-   pass
+print("When typing notes they need to be uppercase, and sharp is adding (#) and flat is adding (b) no spaces")
+
+def the_different_notes (note):
+   thisdict = {
+      "B" : 1,
+      "A#" : 2,
+      "Bb" : 2,
+      "A" : 3,
+      "G#" :4,
+      "Ab" : 4,
+      "G" : 5,
+      "F#" : 6,
+      "Gb" : 6,
+      "F" : 7,
+      "E" : 8,
+      "D#" : 9,
+      "Eb" : 9,
+      "D" : 10,
+      "C#" :11,
+      "Db" : 11,
+      "C" : 12,
+    }
+   return thisdict[note]
+  
+   
+
+# print( the_different_notes()[note])
+
+
+
 
 items =[]
-song_num = -1
-done_entering = False
-while done_entering != True:
-    song_num += 1
-    song_name = input("Enter song name (press Enter to finish) " + str(song_num) + ": ")
-    # highest_note = input("Enter the highest note in the song ")
-    # note_num = input("Enter the highest note number in the song ")
+song_num = 0
+# done_entering = False
+while True:
+    song_name = input("(press Enter to finish) Enter song name " + str(song_num) + ": ")
     if song_name.lower() == "":
        break
+    song_num += 1
+    highest_note = input("Enter the highest note in the song ")
+    if highest_note not in [
+        "B", "A#", "Bb", "A", "G#", "Ab",
+        "G", "F#", "Gb", "F", "E",
+        "D#", "Eb", "D", "C#", "Db", "C"
+        ]:
+       print("note does not work")
+       continue
 
-    items.append(song_name)
+    note_num = the_different_notes(highest_note)
+   
+    items.append([song_name, note_num])
+   
 
-print(items)
 
-    # print("are you done?")
-    # response_to_done = input("type d if done ")
-    # if (response_to_done == "d"):
-    #     done_entering = True
+for song in items:
+   print(song[0], "-", song[1])
+# print(items)
+# print(note_num)
+
 
 print(str(song_num) + " songs in list")
 
-for songs in range (song_num):
- hello = 1
+# for songs in range (song_num):
+#  hello = 1
 
 
 
@@ -72,11 +109,20 @@ for songs in range (song_num):
 
 
 # # of songs above range
-#list of songs similar
-# #Input- how many songs there are
+# list of songs similar
+# Input- how many songs there are
 # List- Songs similar to this range 
 # Function- tell me how many songs would be above my range
 # Selection- if it is above my range or not
+# Sequencing
+# Iteration
+# Output 
+# Porcedure
+
+# Input
+# List
+# Function
+# Selection
 # Sequencing
 # Iteration
 # Output 
