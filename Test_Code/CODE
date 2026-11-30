@@ -1,0 +1,65 @@
+print("When typing notes they need to be uppercase, and sharp is adding (#) and flat is adding (b) no spaces")
+print("What octive is your highest note in: ")
+print("What is your highest note: ")
+
+
+def the_different_notes (note):
+   thisdict = {
+      "B" : 1,
+      "A#" : 2,
+      "Bb" : 2,
+      "A" : 3,
+      "G#" :4,
+      "Ab" : 4,
+      "G" : 5,
+      "F#" : 6,
+      "Gb" : 6,
+      "F" : 7,
+      "E" : 8,
+      "D#" : 9,
+      "Eb" : 9,
+      "D" : 10,
+      "C#" :11,
+      "Db" : 11,
+      "C" : 12,
+    }
+   return thisdict[note]
+  
+   
+
+# print( the_different_notes()[note])
+
+
+
+
+items =[]
+song_num = 0
+# done_entering = False
+while True:
+    song_name = input("(press Enter to finish) Enter song name " + str(song_num + 1) + ": ")
+    if song_name.lower() == "":
+       break
+    song_num += 1
+    octive = input("Enter the Octive: ")
+    highest_note = input("Enter the highest note in the song: ")
+    if highest_note not in [
+        "B", "A#", "Bb", "A", "G#", "Ab",
+        "G", "F#", "Gb", "F", "E",
+        "D#", "Eb", "D", "C#", "Db", "C"
+        ]:
+       print("note does not work")
+       continue
+    highest_note = highest_note + octive
+    note_num = the_different_notes(highest_note)
+   
+    items.append([song_name, note_num])
+   
+
+
+for song in items:
+   print(song[0], "-", song[1])
+# print(items)
+# print(note_num)
+
+
+print(str(song_num) + " songs in list")
