@@ -1,3 +1,4 @@
+#this code was generated using Copilot
 def the_different_notes (note):
    thisdict = {
     "C"  : 0,
@@ -19,45 +20,48 @@ def the_different_notes (note):
     "B"  : 11
     }
    return thisdict[note]
-  
-print("When typing notes they need to be uppercase, and sharp is adding (#) and flat is adding (b) no spaces")
-your_octive = int(input("What octive is your highest note in: "))
-while True:
-    your_note = input("What is your highest note: ")
-    if your_note in [
+
+mylist = [
            "B", "A#", "Bb", "A", "G#", "Ab",
            "G", "F#", "Gb", "F", "E",
            "D#", "Eb", "D", "C#", "Db", "C"
-           ]:
+           ]
+
+  
+print("When typing notes they need to be uppercase, and sharp is adding (#) and flat is adding (b) no spaces")
+your_octive = int(input("What octive is your highest note in: "))
+#this code was generated using Copilot
+while True:
+    your_note = input("What is your highest note: ")
+    #this code was generated using Copilot
+    if your_note in mylist:
+       #this code was generated using Copilot
        your_pitch = the_different_notes(your_note)
        break
     else:
         print("note does not work")
         continue
+    #this code was generated using Copilot
 your_note_num = your_pitch + (your_octive * 12)
 
-
-   
-
-
+#this code was generated using Copilot
 items =[]
 song_num = 0
-# done_entering = False
 while True:
     song_name = input("(press Enter to finish) Enter song name " + str(song_num + 1) + ": ")
     if song_name.lower() == "":
        break
     song_num += 1
     octive = int(input("Enter the Octive: "))
-    highest_note = input("Enter the highest note in the song: ")
-    if highest_note not in [
-        "B", "A#", "Bb", "A", "G#", "Ab",
-        "G", "F#", "Gb", "F", "E",
-        "D#", "Eb", "D", "C#", "Db", "C"
-        ]:
-       print("note does not work")
-       continue
-
+    while True:
+        highest_note = input("Enter the highest note in the song: ")
+        if highest_note not in mylist:
+            print("NOTE DOES NOT WORK")
+            continue
+        else:
+            break
+            
+#this code was generated using Copilot
     note_num = the_different_notes(highest_note) + (octive * 12)
 
     if note_num > your_note_num:
@@ -65,10 +69,11 @@ while True:
     else:
       above_range = False
 
+#this code was generated using Copilot
     items.append([song_name, note_num, above_range])
 
 
-
+#this code was generated using Copilot
 for song in items:
     if song[2]:
         print(song[0] + " - Above your range")
@@ -76,7 +81,6 @@ for song in items:
         print(song[0] + " - In your range")
 
 
-
+#this code was generated using Copilot
 print(str(song_num) + " songs in list")
 
-#$ PS1=">"
