@@ -1,4 +1,3 @@
-#this code was generated using Copilot
 def the_different_notes (note):
    thisdict = {
     "C"  : 0,
@@ -21,28 +20,30 @@ def the_different_notes (note):
     }
    return thisdict[note]
 
+
 mylist = [
-           "B", "A#", "Bb", "A", "G#", "Ab",
-           "G", "F#", "Gb", "F", "E",
-           "D#", "Eb", "D", "C#", "Db", "C"
+           "C", "C#", "Db", "D", "D#", "Eb", 
+           "E", "F", "F#", "Gb", "G", "G#",
+           "Ab", "A", "A#", "Bb", "B"
            ]
 
   
 print("When typing notes they need to be uppercase, and sharp is adding (#) and flat is adding (b) no spaces")
 your_octive = int(input("What octive is your highest note in: "))
-#this code was generated using Copilot
+
+
 while True:
     your_note = input("What is your highest note: ")
-    #this code was generated using Copilot
     if your_note in mylist:
-       #this code was generated using Copilot
        your_pitch = the_different_notes(your_note)
        break
     else:
         print("note does not work")
         continue
-    #this code was generated using Copilot
+
+
 your_note_num = your_pitch + (your_octive * 12)
+
 
 #this code was generated using Copilot
 items =[]
@@ -60,16 +61,11 @@ while True:
             continue
         else:
             break
-            
-#this code was generated using Copilot
     note_num = the_different_notes(highest_note) + (octive * 12)
-
     if note_num > your_note_num:
        above_range = True
     else:
       above_range = False
-
-#this code was generated using Copilot
     items.append([song_name, note_num, above_range])
 
 
@@ -81,6 +77,5 @@ for song in items:
         print(song[0] + " - In your range")
 
 
-#this code was generated using Copilot
 print(str(song_num) + " songs in list")
 
